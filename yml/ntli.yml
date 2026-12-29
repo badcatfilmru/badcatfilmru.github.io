@@ -1,0 +1,2013 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-29 15:56">
+  <shop>
+    <name>NTLI</name>
+    <company>ИП Циренщикова Наталья Владимировна</company>
+    <url>https://ntli-jewelry.ru/</url>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Серьги</category>
+      <category id="2">Бусы</category>
+      <category id="3">Браслеты</category>
+      <category id="4">Арканы</category>
+      <category id="5">Цепочки для очков</category>
+      <category id="6">Броши</category>
+    </categories>
+    <offers>
+      <offer id="nc-akv-43-01" available="true">
+        <url>https://ntli-jewelry.ru/product/kole-ntli-iz-akvamarina/</url>
+        <price>7490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/495574251991/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/495574251991/02-1280.webp</picture>
+        <name>Колье NTLI из аквамарина</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-akv-43-01</vendorCode>
+        <description>Колье-бусы из аквамарина Бусы из комплекта. Браслет и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-flu-10-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-flyuorita-dlinnye/</url>
+        <price>6990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/459200990041/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/459200990041/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/459200990041/03-1280.webp</picture>
+        <name>Серьги NTLI из флюорита длинные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-flu-10-01</vendorCode>
+        <description>Серьги из флюорита (длинные)</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-ber-8-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-berilla/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/418421564351/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/418421564351/02-1280.webp</picture>
+        <name>Серьги NTLI из берилла</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-ber-8-01</vendorCode>
+        <description>Серьги из берилла Серьги из комплекта. Браслет и бусы можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-ber-17-01" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-berilla/</url>
+        <price>8990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/544972658711/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/544972658711/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/544972658711/03-1280.webp</picture>
+        <name>Браслет NTLI из берилла</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-ber-17-01</vendorCode>
+        <description>Браслет из берилла Браслет из комплекта. Бусы и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-ber-68-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-berilla/</url>
+        <price>16590</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/709816766771/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/709816766771/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/709816766771/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/709816766771/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/709816766771/05-1280.webp</picture>
+        <name>Бусы NTLI из берилла</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-ber-68-01</vendorCode>
+        <description>Бусы-трансформеры (за счет браслета) из разноцветного, крупного берилла с кулоном в комплекте. Бусы из комплекта. Браслет и серьги можно приобрести отдельно. Бусы можно удлинить за счет браслета (приобретается отдельно)</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-flu-4-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-flyuorita-s-gematitom/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/893723055291/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/893723055291/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/893723055291/03-1280.webp</picture>
+        <name>Серьги NTLI из флюорита с гематитом</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-flu-4-01</vendorCode>
+        <description>Серьги из флюорита Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-flu-16-01" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-flyuorita/</url>
+        <price>8490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/777934575201/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/777934575201/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/777934575201/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/777934575201/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/777934575201/05-1280.webp</picture>
+        <name>Браслет NTLI из флюорита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-flu-16-01</vendorCode>
+        <description>Браслет из флюорита с регулируемой застёжкой</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kw-pink-5-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-rozovogo-madagaskarskogo-kvartsa-s-businami/</url>
+        <price>5990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/658635552171/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/658635552171/02-1280.webp</picture>
+        <name>Серьги NTLI из розового мадагаскарского кварца с бусинами</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kw-pink-5-01</vendorCode>
+        <description>Серьги из мадагаскарского розового кварца Серьги из комплекта. Браслет и бусы можно приобрести отдельно. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-lab-5-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-labradora-s-tsirkonom/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/519376692751/01-1280.webp</picture>
+        <name>Серьги NTLI из лабрадора с цирконом</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-lab-5-01</vendorCode>
+        <description>Серьги из лабрадора Серьги из комплекта. Браслет и бусы можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-lab-55-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-labradora/</url>
+        <price>14490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/378966331361/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/378966331361/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/378966331361/03-1280.webp</picture>
+        <name>Бусы NTLI из лабрадора</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-lab-55-01</vendorCode>
+        <description>Бусы-трансформеры (за счет браслета) из лабрадора со съёмным кулоном кистью (сотуар). Бусы из комплекта. Браслет, серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-gem-02" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-zhemchuga-barokko/</url>
+        <price>25990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/930663921931/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/930663921931/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/930663921931/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/930663921931/04-1280.webp</picture>
+        <name>Бусы NTLI из жемчуга барокко</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-gem-02</vendorCode>
+        <description>Бусы из жемчуга барокко</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-gem-01" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-zhemchuga-barokko/</url>
+        <price>10990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/566869058041/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/566869058041/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/566869058041/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/566869058041/04-1280.webp</picture>
+        <name>Браслет NTLI из жемчуга барокко</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-gem-01</vendorCode>
+        <description>Браслет из жемчуга барокко</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-lab-3-6-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-labradora-dlinnye/</url>
+        <price>5490</price><oldprice>6200</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/330469229261/01-1280.webp</picture>
+        <name>Серьги NTLI из лабрадора длинные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-lab-3-6-01</vendorCode>
+        <description>Серьги из лабрадора Серьги из комплекта. Браслет и бусы можно приобрести отдельно. Цвет: Серый, бежевый, имеет иризацию на свету переливается от темно-серого до ярко-голубого цвета! Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-lab-6-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-labradora-s-krugloy-businoy/</url>
+        <price>6000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/119317019701/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/119317019701/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/119317019701/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/119317019701/04-1280.webp</picture>
+        <name>Серьги NTLI из лабрадора с круглой бусиной</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-lab-6-01</vendorCode>
+        <description>Серьги из лабрадора Длина изделия: 6,5 см Камни: Лабрадор, граненная круглая бусина 12 мм Камни: Циркон 4 мм Цвет: Серый, бежевый, имеет иризацию на свету переливается от темно-серого до ярко-голубого цвета! Цвет фурнитуры: Золотой Фурнитура: Позолоченное покрытие, с цирконами, фурнитура премиум класса. Не тяжелые. Подвижные. Английская застежка. Серьги аккуратно упакованы в коробочку для хранения или подарка. Мы можем сделать для вас любую длину сережек под заказ, для этого укажите необходимую длину в комментариях к заказу. Сроки изготовления обсуждаются индивидуально.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-akv-65-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-akvamarina/</url>
+        <price>12990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/595330035681/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/595330035681/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/595330035681/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/595330035681/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/595330035681/05-1280.webp</picture>
+        <name>Бусы NTLI из аквамарина</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-akv-65-01</vendorCode>
+        <description>Бусы-трансформеры(за счет браслета) из аквамарина со вставкой из жемчуга и съемным кулоном Бусы из комплекта. Браслет и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-ag-pink-11-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-agata-druzy-krupnye/</url>
+        <price>6990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/343189683441/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/343189683441/02-1280.webp</picture>
+        <name>Серьги NTLI из агата-друзы крупные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-ag-pink-11-01</vendorCode>
+        <description>Серьги из агата-друзы Не тяжелые. Подвижные Английская застежка. Гипоаллергенные.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-rt-55-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-rauhtopaza/</url>
+        <price>8990</price><oldprice>12100</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/644158198881/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/644158198881/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/644158198881/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/644158198881/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/644158198881/05-1280.webp</picture>
+        <name>Бусы NTLI из раухтопаза</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-rt-55-01</vendorCode>
+        <description>Бусы-трансформеры (за счет браслета) из раухтопаза Бусы из комплекта. Браслет (можно удлинить бусы за счет браслета) и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-rt-17-01" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-rauhtopaza/</url>
+        <price>6990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/947095983001/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/947095983001/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/947095983001/03-1280.webp</picture>
+        <name>Браслет NTLI из раухтопаза</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-rt-17-01</vendorCode>
+        <description>Браслет из раухтопаза Браслет из комплекта. Бусы и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-rt-11-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-rauhtopaza-dlinnye/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/192585032441/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/192585032441/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/192585032441/03-1280.webp</picture>
+        <name>Серьги NTLI из раухтопаза длинные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-rt-11-01</vendorCode>
+        <description>Серьги из раухтопаза (длинные) Серьги из комплекта. Браслет и бусы можно приобрести отдельно. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-kw-pink-55-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-madagaskarskogo-kvartsa/</url>
+        <price>11990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/188440408251/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/188440408251/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/188440408251/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/188440408251/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/188440408251/05-1280.webp</picture>
+        <name>Бусы NTLI из мадагаскарского кварца</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-kw-pink-55-01</vendorCode>
+        <description>Бусы-трансформеры из мадагаскарского розового кварца со съемным кулоном. Бусы из комплекта. Браслет и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-kw-pink-11-01" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-madagaskarskogo-kvartsa/</url>
+        <price>8990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/109744935881/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/109744935881/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/109744935881/03-1280.webp</picture>
+        <name>Браслет NTLI из мадагаскарского кварца</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-kw-pink-11-01</vendorCode>
+        <description>Браслет из мадагаскарского розового кварца Браслет из комплекта. Бусы и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-cit-16-01" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-tsitrina-v-3-niti/</url>
+        <price>18990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/253454350261/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/253454350261/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/253454350261/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/253454350261/04-1280.webp</picture>
+        <name>Браслет NTLI из цитрина в 3 нити</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-cit-16-01</vendorCode>
+        <description>Браслет из цитрина в 3 ряда нитей Браслет из комплекта. Бусы и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-per-wh-61-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-belogo-perlamutra-so-semnym-kulonom/</url>
+        <price>9990</price><oldprice>11000</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/321816270261/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/321816270261/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/321816270261/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/321816270261/04-1280.webp</picture>
+        <name>Бусы NTLI из белого перламутра со съемным кулоном</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-per-wh-61-01</vendorCode>
+        <description>Бусы из белого перламутра со съёмным кулоном Бусы из комплекта. Браслет , чокер и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-ams-17-01" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-ametista/</url>
+        <price>9990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/912002177801/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/912002177801/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/912002177801/03-1280.webp</picture>
+        <name>Браслет NTLI из аметиста</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-ams-17-01</vendorCode>
+        <description>Браслет-чокер (трансформер) из крупных бусин аметиста и аметрина В комплекте идет цепочка, чтобы сделать чокер. Браслет из комплекта. Бусы и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-per-beg-70-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-caramelle-iz-perlamutra/</url>
+        <price>10990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/247926565901/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/247926565901/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/247926565901/03-1280.webp</picture>
+        <name>Бусы NTLI Caramelle из перламутра</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-per-beg-70-01</vendorCode>
+        <description>Бусы из бежевого перламутра с несъемным кулоном Бусы из комплекта. Браслет и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-ams-4-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-ametista/</url>
+        <price>5490</price><oldprice>6600</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/497863170301/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/497863170301/02-1280.webp</picture>
+        <name>Серьги NTLI из аметиста</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-ams-4-01</vendorCode>
+        <description>Серьги из аметиста Серьги из комплекта. Бусы можно приобрести отдельно. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-ames-5-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-ametista-s-krupnym-kamnem/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/341720223291/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/341720223291/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/341720223291/03-1280.webp</picture>
+        <name>Серьги NTLI из аметиста с крупным камнем</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-ames-5-01</vendorCode>
+        <description>Серьги из аметиста с крупным камнем Серьги из комплекта. Браслет и бусы можно приобрести отдельно. Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-per-wh-60-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-belogo-perlamutra/</url>
+        <price>9990</price><oldprice>12000</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/108735540261/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/108735540261/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/108735540261/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/108735540261/04-1280.webp</picture>
+        <name>Бусы NTLI из белого перламутра</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-per-wh-60-01</vendorCode>
+        <description>Бусы из белого перламутра</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-lab-6-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-kisti-ntli-iz-labradora-s-pozolotoy/</url>
+        <price>8990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/521442631441/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/521442631441/02-1280.webp</picture>
+        <name>Серьги-кисти NTLI из лабрадора с позолотой</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-lab-6-02</vendorCode>
+        <description>Серьги-кисти из лабрадора Легкие. Подвижные. Английская застежка. Цвет: Светло - серый, имеет иризацию на свету переливается от золотистого до ярко-голубого цвета!</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kw-green-10-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-kvartsa-druzy-zelenye/</url>
+        <price>6990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/598466791231/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/598466791231/02-1280.webp</picture>
+        <name>Серьги NTLI из кварца-друзы зеленые</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kw-green-10-01</vendorCode>
+        <description>Серьги из друзы тонированного кварца Цвет: Зеленый и другие его оттенки Легкие. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-gem-7-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-belogo-barochnogo-zhemchuga-v-krugloy-oprave/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/831757858621/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/831757858621/02-1280.webp</picture>
+        <name>Серьги NTLI из белого барочного жемчуга в круглой оправе</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-gem-7-01</vendorCode>
+        <description>Серьги из белого барочного жемчуга Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kw-pink-5-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-kvartsa/</url>
+        <price>5990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/283305446041/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/283305446041/02-1280.webp</picture>
+        <name>Серьги NTLI из кварца</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kw-pink-5-02</vendorCode>
+        <description>Серьги из розового кварца с крупным камнем. Серьги из комплекта. Браслет и бусы можно приобрести отдельно. Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-gem-8,5-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-sirenevo-rozovogo-barochnogo-zhemchuga-v-serebristoy-oprave/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/868725261571/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/868725261571/02-1280.webp</picture>
+        <name>Серьги NTLI из сиренево-розового барочного жемчуга в серебристой оправе</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-gem-8,5-01</vendorCode>
+        <description>Серьги из сиренево-розового барочного жемчуга Не тяжелые. Гипоаллергенные. Подвижные.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-gem-5-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-belogo-barochnogo-zhemchuga-s-dlinnoy-podveskoy/</url>
+        <price>6990</price><oldprice>7500</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/447382219911/01-1280.webp</picture>
+        <name>Серьги NTLI из белого барочного жемчуга с длинной подвеской</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-gem-5-01</vendorCode>
+        <description>Серьги из белого барочного жемчуга Не тяжелые. Гипоаллергенная. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-kw-pink-17-01" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-rozovogo-kvartsa/</url>
+        <price>9990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/450073894351/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/450073894351/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/450073894351/03-1280.webp</picture>
+        <name>Браслет NTLI из розового кварца</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-kw-pink-17-01</vendorCode>
+        <description>Браслет-чокер (трансформер) из крупных бусин розового кварца В комплекте идет цепочка, чтобы сделать чокер. Браслет из комплекта. Бусы и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-lab-17-03" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-labradora/</url>
+        <price>8990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/272942893891/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/272942893891/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/272942893891/03-1280.webp</picture>
+        <name>Браслет NTLI из лабрадора</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-lab-17-03</vendorCode>
+        <description>Браслет из лабрадора Браслет из комплекта. Бусы и серьги можно приобрести отдельно. Цвет: Светло-серый, почти прозрачный, имеет хорошую иризацию, на свету переливается от золотистого до ярко-голубого цвета!</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-lab-17-04" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-labradora-v-5-nitey/</url>
+        <price>10990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/144197061531/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/144197061531/02-1280.webp</picture>
+        <name>Браслет NTLI из лабрадора в 5 нитей</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-lab-17-04</vendorCode>
+        <description>Браслет из лабрадора в пять нитей Браслет из комплекта. Бусы, браслет и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-lab-07-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-labradora-svetlo-serye/</url>
+        <price>4990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/461439481771/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/461439481771/02-1280.webp</picture>
+        <name>Серьги NTLI из лабрадора светло-серые</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-lab-07-01</vendorCode>
+        <description>Серьги из лабрадора. Серьги из комплекта. Браслет, бусы и браслет можно приобрести отдельно. Цвет: Светло-серый, почти прозрачный, имеет хорошую иризацию, на свету переливается от золотистого до ярко-голубого цвета. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-gr-10-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-zelenogo-granata/</url>
+        <price>7500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/883649668521/01-1280.webp</picture>
+        <name>Серьги NTLI из зеленого граната</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-gr-10-01</vendorCode>
+        <description>Серьги из зеленого граната с цепочкой Серьги из комплекта. Бусы можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-per-wh-05-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-perlamutra-s-podveskoy-kapley/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/509840622111/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/509840622111/02-1280.webp</picture>
+        <name>Серьги NTLI из перламутра с подвеской-каплей</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-per-wh-05-01</vendorCode>
+        <description>Серьги из круглой пластины прозрачно-белого перламутра , с гальванической окантовкой позолотой Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-per-wh-05-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-perlamutra-s-dlinnoy-podveskoy/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/712603381791/01-1280.webp</picture>
+        <name>Серьги NTLI из перламутра с длинной подвеской</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-per-wh-05-02</vendorCode>
+        <description>Серьги из круглой пластины прозрачно-белого перламутра , с гальванической окантовкой позолотой Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-flu-04-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-flyuorita-myatnye/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/313618026461/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/313618026461/02-1280.webp</picture>
+        <name>Серьги NTLI из флюорита мятные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-flu-04-02</vendorCode>
+        <description>Серьги из флюорита мятного цвета Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-flu-04-03" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-flyuorita-myatnye-granenye/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/346165722691/01-1280.webp</picture>
+        <name>Серьги NTLI из флюорита мятные граненые</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-flu-04-03</vendorCode>
+        <description>Серьги из флюорита мятного цвета Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-ang-16-01" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-angelita/</url>
+        <price>10990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/569688740951/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/569688740951/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/569688740951/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/569688740951/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/569688740951/05-1280.webp</picture>
+        <name>Браслет NTLI из ангелита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-ang-16-01</vendorCode>
+        <description>Браслет из ангелита в пять нитей Браслет из комплекта. Бусы и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-ang-121-01" available="true">
+        <url>https://ntli-jewelry.ru/product/arkan-ntli-iz-angelita/</url>
+        <price>19990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/673302288421/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/673302288421/02-1280.webp</picture>
+        <name>Аркан NTLI из ангелита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-ang-121-01</vendorCode>
+        <description>Бусы-арканы из ангелита Можно носить как в варианте аркана, так и в варианте многорядных бус. Бусы из комплекта. Браслет , серьги средние или серьги длинные можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-lab-180-01" available="true">
+        <url>https://ntli-jewelry.ru/product/arkan-ntli-iz-labradora/</url>
+        <price>23990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/373041586881/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/373041586881/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/373041586881/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/373041586881/04-1280.webp</picture>
+        <name>Аркан NTLI из лабрадора</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-lab-180-01</vendorCode>
+        <description>Бусы-арканы из лабрадора Можно носить как в варианте аркана, так и в варианте многорядных бус. Бусы из комплекта. Браслет и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-ang-15-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-angelita-ochen-dlinnye/</url>
+        <price>4990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/154576847891/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/154576847891/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/154576847891/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/154576847891/04-1280.webp</picture>
+        <name>Серьги NTLI из ангелита очень длинные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-ang-15-01</vendorCode>
+        <description>Серьги из ангелита мятного цвета длинные Серьги из комплекта. Браслет и бусы можно приобрести отдельно. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-lab-6-03" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-kisti-ntli-iz-labradora-serebristye/</url>
+        <price>7990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/509233567031/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/509233567031/02-1280.webp</picture>
+        <name>Серьги-кисти NTLI из лабрадора серебристые</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-lab-6-03</vendorCode>
+        <description>Серьги-кисти из лабрадора Цвет: Светло - серый, имеет иризацию на свету переливается от золотистого до ярко-голубого цвета! Легкие. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-ams-39-01" available="true">
+        <url>https://ntli-jewelry.ru/product/choker-ntli-iz-ametista-i-peridota/</url>
+        <price>7990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/298082389441/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/298082389441/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/298082389441/03-1280.webp</picture>
+        <name>Чокер NTLI из аметиста и перидота</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-ams-39-01</vendorCode>
+        <description>Чокер из аметиста и перидота</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-gem-184-01" available="true">
+        <url>https://ntli-jewelry.ru/product/arkan-ntli-iz-chernogo-zhemchuga/</url>
+        <price>50990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/765381948401/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/765381948401/02-1280.webp</picture>
+        <name>Аркан NTLI из черного жемчуга</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-gem-184-01</vendorCode>
+        <description>Бусы-аркан из черного жемчуга. Можно носить как в варианте аркана, так и в варианте многорядных бус. Бусы из комплекта. Браслет, серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-gem-08-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-sirenevo-rozovogo-barochnogo-zhemchuga-dlinnye/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/843582305641/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/843582305641/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/843582305641/03-1280.webp</picture>
+        <name>Серьги NTLI из сиренево-розового барочного жемчуга длинные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-gem-08-01</vendorCode>
+        <description>Серьги из сиренево-розового барочного жемчуга Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-gem-09-03" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-sirenevo-rozovogo-barochnogo-zhemchuga-s-podveskami/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/729260695161/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/729260695161/02-1280.webp</picture>
+        <name>Серьги NTLI из сиренево-розового барочного жемчуга с подвесками</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-gem-09-03</vendorCode>
+        <description>Серьги из сиренево-розового барочного жемчуга Не тяжелые. Гипоаллергенные. Подвижные.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-per-wh-12-03" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-perlamutra-s-reznoy-rozoy/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/556345454961/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/556345454961/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/556345454961/03-1280.webp</picture>
+        <name>Серьги NTLI из перламутра с резной розой</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-per-wh-12-03</vendorCode>
+        <description>Серьги из белого резного перламутра - роза. Браслет и бусы можно приобрести отдельно. Гипоаллергенные. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-ag-pink-10-03" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-agata-druzy-tsveta-fuksii/</url>
+        <price>5490</price><oldprice>6600</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/327176530021/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/327176530021/02-1280.webp</picture>
+        <name>Серьги NTLI из агата-друзы цвета фуксии</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-ag-pink-10-03</vendorCode>
+        <description>Серьги из друзы тонированного агата цвета фуксии Не тяжелые. Подвижные Английская застежка. Гипоаллергенные.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-ag-yellow-10-04" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-agata-druzy-zheltye/</url>
+        <price>5490</price><oldprice>6600</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/858104628311/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/858104628311/02-1280.webp</picture>
+        <name>Серьги NTLI из агата-друзы желтые</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-ag-yellow-10-04</vendorCode>
+        <description>Серьги из друзы тонированного агата желтого цвета Не тяжелые. Подвижные Английская застежка. Гипоаллергенные.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kw-9,5-04" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-kvartsa-druzy-s-angelitom/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/565770546821/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/565770546821/02-1280.webp</picture>
+        <name>Серьги NTLI из кварца-друзы с ангелитом</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kw-9,5-04</vendorCode>
+        <description>Серьги из друзы тонированного кварца в металлическом корпусе бирюзового цвета Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kw-10-04" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-kvartsa-druzy-serye-asimmetrichnye/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/846347167351/01-1280.webp</picture>
+        <name>Серьги NTLI из кварца-друзы серые асимметричные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kw-10-04</vendorCode>
+        <description>Серьги из друзы тонированного серого кварца в металлическом корпусе ассиметричные Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-ang-09-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-angelita-na-tsepochke-s-businami/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/347093744011/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/347093744011/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/347093744011/03-1280.webp</picture>
+        <name>Серьги NTLI из ангелита на цепочке с бусинами</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-ang-09-02</vendorCode>
+        <description>Серьги из ангелита мятного цвета длинные Серьги из комплекта. Браслет и бусы можно приобрести отдельно. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-ang-06-03" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-angelita-na-tsepochke/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/349866320161/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/349866320161/02-1280.webp</picture>
+        <name>Серьги NTLI из ангелита на цепочке</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-ang-06-03</vendorCode>
+        <description>Серьги из ангелита мятного цвета средней длины Серьги из комплекта. Браслет#nbsp и бусы можно приобрести отдельно. Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-per-wh-12-04" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-perlamutra-s-landyshem/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/925370677841/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/925370677841/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/925370677841/03-1280.webp</picture>
+        <name>Серьги NTLI из перламутра с ландышем</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-per-wh-12-04</vendorCode>
+        <description>Серьги из белого резного перламутра - ландыш. Гипоаллергенные. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-flu-08-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-reznogo-flyuorita-sirenevye/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/509861782121/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/509861782121/02-1280.webp</picture>
+        <name>Серьги NTLI из резного флюорита сиреневые</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-flu-08-01</vendorCode>
+        <description>Серьги из резного флюорита сиреневого цвета Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kw-07-06" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-kvartsa-druzy-raznotsvetnye/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/541019849121/01-1280.webp</picture>
+        <name>Серьги NTLI из кварца-друзы разноцветные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kw-07-06</vendorCode>
+        <description>Серьги из друзы тонированного кварца в металлическом корпусе бирюзового цвета Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-per-wh-04-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-perlamutra-korotkie/</url>
+        <price>4990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/791499515311/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/791499515311/02-1280.webp</picture>
+        <name>Серьги NTLI из перламутра короткие</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-per-wh-04-02</vendorCode>
+        <description>Серьги из белого резного перламутра Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-akv-10-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-akvamarina-dlinnye/</url>
+        <price>5990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/509845613531/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/509845613531/02-1280.webp</picture>
+        <name>Серьги NTLI из аквамарина длинные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-akv-10-02</vendorCode>
+        <description>Серьги из аквамарина (длинные) Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kean-04-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-kianita-kruglye/</url>
+        <price>5990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/924174075471/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/924174075471/02-1280.webp</picture>
+        <name>Серьги NTLI из кианита круглые</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kean-04-01</vendorCode>
+        <description>Серьги из кианита Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kean-04-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-kianita-korotkie/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/395343437701/01-1280.webp</picture>
+        <name>Серьги NTLI из кианита короткие</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kean-04-02</vendorCode>
+        <description>Серьги из кианита Гипоаллергенные. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kw-cit-7-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-rozovogo-kvartsa-i-tsitrina/</url>
+        <price>5990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/636510937951/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/636510937951/02-1280.webp</picture>
+        <name>Серьги NTLI из розового кварца и цитрина</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kw-cit-7-01</vendorCode>
+        <description>Серьги из розового мадагаскарского кварца Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-per-07-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-peridota/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/321361042161/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/321361042161/02-1280.webp</picture>
+        <name>Серьги NTLI из перидота</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-per-07-01</vendorCode>
+        <description>Серьги из перидота Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-per-wh-17-02" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-perlamutra/</url>
+        <price>9990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/244685043671/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/244685043671/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/244685043671/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/244685043671/04-1280.webp</picture>
+        <name>Браслет NTLI из перламутра</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-per-wh-17-02</vendorCode>
+        <description>Браслет из белого перламутра в пять нитей Браслет из комплекта. Бусы, чокер и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-per-wh-13-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-perlamutra-dlinnye/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/439793253521/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/439793253521/02-1280.webp</picture>
+        <name>Серьги NTLI из перламутра длинные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-per-wh-13-01</vendorCode>
+        <description>Серьги из белого резного перламутра Серьги из комплекта. Бусы-чокер и браслет можно приобрести отдельно. Гипоаллергенные. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kw-07-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-kvartsa-druzy-sinie/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/901332751101/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/901332751101/02-1280.webp</picture>
+        <name>Серьги NTLI из кварца-друзы синие</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kw-07-01</vendorCode>
+        <description>Серьги из друзы тонированного синего кварца в металлическом корпусе Гипоаллергенные. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kw-07-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-kvartsa-druzy-sinie-s-bahromoy/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/489189694711/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/489189694711/02-1280.webp</picture>
+        <name>Серьги NTLI из кварца-друзы синие с бахромой</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kw-07-02</vendorCode>
+        <description>Серьги из друзы тонированного кварца в металлическом корпусе Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kw-blue-5,5-03" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-kvartsa-druzy-golubye/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/576605159071/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/576605159071/02-1280.webp</picture>
+        <name>Серьги NTLI из кварца-друзы голубые</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kw-blue-5,5-03</vendorCode>
+        <description>Серьги из друзы тонированного синего кварца Гипоаллергенные. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kw-pink-04-04" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-kvartsa-druzy-rozovye/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/733776222981/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/733776222981/02-1280.webp</picture>
+        <name>Серьги NTLI из кварца-друзы розовые</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kw-pink-04-04</vendorCode>
+        <description>Серьги из друзы тонированного розового кварца Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kw-gray-4,5-05" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-koralla-druzy/</url>
+        <price>4990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/705542533611/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/705542533611/02-1280.webp</picture>
+        <name>Серьги NTLI из коралла-друзы</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kw-gray-4,5-05</vendorCode>
+        <description>Серьги из друзы тонированного коралла в форме звездочки Гипоаллергенные. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-gem-3,5-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-sirenevo-rozovogo-barochnogo-zhemchuga-s-tsirkonom/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/780907747281/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/780907747281/02-1280.webp</picture>
+        <name>Серьги NTLI из сиренево-розового барочного жемчуга с цирконом</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-gem-3,5-01</vendorCode>
+        <description>Серьги из сиренево-розового барочного жемчуга Гипоаллергенные. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-lab-06-03" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-kisti-ntli-iz-labradorita/</url>
+        <price>7990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/304805735741/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/304805735741/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/304805735741/03-1280.webp</picture>
+        <name>Серьги-кисти NTLI из лабрадорита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-lab-06-03</vendorCode>
+        <description>Серьги-кисти из лабрадорита Гипоаллергенные. Легкие. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-gem-04-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-belogo-barochnogo-zhemchuga-mini/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/441253217481/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/441253217481/02-1280.webp</picture>
+        <name>Серьги NTLI из белого барочного жемчуга мини</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-gem-04-02</vendorCode>
+        <description>Серьги из белого барочного жемчуга Гипоаллергенные. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-ang-06-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-angelita-krupnye-kruglye/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/197558457681/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/197558457681/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/197558457681/03-1280.webp</picture>
+        <name>Серьги NTLI из ангелита крупные круглые</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-ang-06-01</vendorCode>
+        <description>Серьги из ангелита мятного цвета Гипоаллергенные. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-ang-03-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-angelita-mini/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/374553456541/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/374553456541/02-1280.webp</picture>
+        <name>Серьги NTLI из ангелита мини</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-ang-03-02</vendorCode>
+        <description>Серьги из ангелита мятного цвета Цвет: Мятный, с тонкими белыми прожилками и облачками. Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-per-wh-6,5-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-rakushki-kolokolchik/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/149318097171/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/149318097171/02-1280.webp</picture>
+        <name>Серьги NTLI из ракушки-колокольчик</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-per-wh-6,5-02</vendorCode>
+        <description>Серьги из ракушки с гальваническим покрытием золотом Гипоаллергенные. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-per-wh-10-03" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-rakushki/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/247052274281/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/247052274281/02-1280.webp</picture>
+        <name>Серьги NTLI из ракушки</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-per-wh-10-03</vendorCode>
+        <description>Серьги из ракушки с гальваническим покрытием золотом Гипоаллергенные. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-gem-07-04" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-chernogo-barochnogo-zhemchuga/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/372056787491/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/372056787491/02-1280.webp</picture>
+        <name>Серьги NTLI из черного барочного жемчуга</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-gem-07-04</vendorCode>
+        <description>Серьги из черного барочного жемчуга Серьги из комплекта. Браслет#nbsp, бусы можно приобрести отдельно. Не тяжелые. Гипоаллергенные. Подвижные.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kw-4,5-06" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-kvartsa-druzy-zelenye-mini/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/265329720681/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/265329720681/02-1280.webp</picture>
+        <name>Серьги NTLI из кварца-друзы зеленые мини</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kw-4,5-06</vendorCode>
+        <description>Серьги из друзы тонированного синего кварца в металлическом корпусе Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-ams-4,5-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-zelenogo-ametista/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/476354208231/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/476354208231/02-1280.webp</picture>
+        <name>Серьги NTLI из зеленого аметиста</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-ams-4,5-01</vendorCode>
+        <description>Серьги из зеленого аметиста. Серьги из комплекта. Колье-чокер можно приобрести отдельно. Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-per-wh-4-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-perlamutra-mini/</url>
+        <price>5490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/991523982431/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/991523982431/02-1280.webp</picture>
+        <name>Серьги NTLI из перламутра мини</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-per-wh-4-02</vendorCode>
+        <description>Серьги из белого резного перламутра Гипоаллергенные. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-akv-5-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-akvamarina-s-rakovinoy/</url>
+        <price>5390</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/158793021511/01-1280.webp</picture>
+        <name>Серьги NTLI из аквамарина с раковиной</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-akv-5-02</vendorCode>
+        <description>Серьги из аквамарина с раковиной Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-gr-210-01" available="true">
+        <url>https://ntli-jewelry.ru/product/arkan-ntli-iz-zelenogo-granata/</url>
+        <price>35990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/253306246511/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/253306246511/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/253306246511/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/253306246511/04-1280.webp</picture>
+        <name>Аркан NTLI из зеленого граната</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-gr-210-01</vendorCode>
+        <description>Бусы-аркан из зеленого граната. Можно носить как в варианте аркана, так и в варианте многорядных бус. Бусы из комплекта. Серьги, браслет можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-gr-185-01" available="true">
+        <url>https://ntli-jewelry.ru/product/arkan-ntli-iz-krasnogo-granata/</url>
+        <price>25990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/409204080881/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/409204080881/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/409204080881/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/409204080881/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/409204080881/05-1280.webp</picture>
+        <name>Аркан NTLI из красного граната</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-gr-185-01</vendorCode>
+        <description>Бусы-аркан из красного граната Можно носить как в варианте аркана, так и в варианте многорядных бус. Аркан из комплекта. Браслет и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="gl-kw-pink-60-01" available="true">
+        <url>https://ntli-jewelry.ru/product/tsepochka-choker-na-ochki-ntli-iz-rozovogo-kvartsa/</url>
+        <price>5990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/507869455481/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/507869455481/02-1280.webp</picture>
+        <name>Цепочка-чокер на очки NTLI из розового кварца</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>gl-kw-pink-60-01</vendorCode>
+        <description>Цепочка-чокер на очки из розового кварца</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="gl-gr-55-01" available="true">
+        <url>https://ntli-jewelry.ru/product/tsepochka-choker-na-ochki-ntli-iz-krasnogo-granata/</url>
+        <price>7490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/929766013801/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/929766013801/02-1280.webp</picture>
+        <name>Цепочка-чокер на очки NTLI из красного граната</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>gl-gr-55-01</vendorCode>
+        <description>Цепочка-чокер на очки из красного граната</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="gl-coral-60-01" available="true">
+        <url>https://ntli-jewelry.ru/product/tsepochka-choker-na-ochki-ntli-iz-koralla/</url>
+        <price>5990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/804432244131/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/804432244131/02-1280.webp</picture>
+        <name>Цепочка-чокер на очки NTLI из коралла</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>gl-coral-60-01</vendorCode>
+        <description>Цепочка-чокер на очки из коралла</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="gl-turm-60-01" available="true">
+        <url>https://ntli-jewelry.ru/product/tsepochka-choker-na-ochki-ntli-iz-turmalina/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/405691315171/01-1280.webp</picture>
+        <name>Цепочка-чокер на очки NTLI из турмалина</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>gl-turm-60-01</vendorCode>
+        <description>Цепочка-чокер на очки из шпинели и турмалина</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-gr-17-04" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-krasnogo-granata/</url>
+        <price>15990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/271580160161/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/271580160161/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/271580160161/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/271580160161/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/271580160161/05-1280.webp</picture>
+        <name>Браслет NTLI из красного граната</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-gr-17-04</vendorCode>
+        <description>Браслет из красного граната в 11 рядов нитей Браслет из комплекта. Аркан и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kean-8-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-kianita-na-tsepochke/</url>
+        <price>6990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/684121725481/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/684121725481/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/684121725481/03-1280.webp</picture>
+        <name>Серьги NTLI из кианита на цепочке</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kean-8-01</vendorCode>
+        <description>Серьги из кианита Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-turm-25-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-kaskad-asimmetriya-ntli-iz-turmalina-i-shpineli/</url>
+        <price>8990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/239882103621/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/239882103621/02-1280.webp</picture>
+        <name>Серьги-каскад асимметрия NTLI из турмалина и шпинели</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-turm-25-01</vendorCode>
+        <description>Серьги из турмалина, горного хрусталя и шпинели Легкие. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-turm-210-01" available="true">
+        <url>https://ntli-jewelry.ru/product/arkan-ntli-iz-turmalina/</url>
+        <price>35990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/665077025881/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/665077025881/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/665077025881/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/665077025881/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/665077025881/05-1280.webp</picture>
+        <name>Аркан NTLI из турмалина</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-turm-210-01</vendorCode>
+        <description>Бусы-арканы из турмалина Бусы из комплекта. Серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-turm-00-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-kisti-ntli-iz-turmalina/</url>
+        <price>8490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/325711032021/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/325711032021/02-1280.webp</picture>
+        <name>Серьги-кисти NTLI из турмалина</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-turm-00-02</vendorCode>
+        <description>Серьги-кисти из турмалина Серьги-кисти входят в комплект. Аркан можно приобрести отдельно. Легкие. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="gl-turm-60-02" available="true">
+        <url>https://ntli-jewelry.ru/product/tsepochka-choker-na-ochki-ntli-iz-turmalina-v-dve-niti/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/549363892031/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/549363892031/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/549363892031/03-1280.webp</picture>
+        <name>Цепочка-чокер на очки NTLI из турмалина в две нити</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>gl-turm-60-02</vendorCode>
+        <description>Цепочка-чокер на очки из шпинели и турмалина</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-gr-00-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-kisti-ntli-iz-krasnogo-granata/</url>
+        <price>7990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/805386960441/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/805386960441/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/805386960441/03-1280.webp</picture>
+        <name>Серьги-кисти NTLI из красного граната</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-gr-00-02</vendorCode>
+        <description>Серьги-кисти из красного граната Серьги-кисти входят в комплект. Аркан и браслет можно приобрести отдельно. Легкие. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-kw-pink-21-01" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-rozovogo-madagaskarskogo-kvartsa/</url>
+        <price>9990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/189041786741/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/189041786741/02-1280.webp</picture>
+        <name>Браслет NTLI из розового мадагаскарского кварца</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-kw-pink-21-01</vendorCode>
+        <description>Браслет-чокер (трансформер) из крупных бусин розового мадагаскарского кварца. Браслет из комплекта. Бусы и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="gl-labr-60-01" available="true">
+        <url>https://ntli-jewelry.ru/product/tsepochka-choker-na-ochki-ntli-iz-labradora/</url>
+        <price>7490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/888535909381/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/888535909381/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/888535909381/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/888535909381/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/888535909381/05-1280.webp</picture>
+        <name>Цепочка-чокер на очки NTLI из лабрадора</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>gl-labr-60-01</vendorCode>
+        <description>Цепочка-чокер на очки из лабрадора</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-09-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-koltsa/</url>
+        <price>4990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/150421135121/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/150421135121/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/150421135121/03-1280.webp</picture>
+        <name>Серьги NTLI кольца</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-09-01</vendorCode>
+        <description>Серьги NTLI кольца Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-lab-62-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-galstuk-ntli-iz-labradora-i-kianita/</url>
+        <price>35990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/611981931761/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/611981931761/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/611981931761/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/611981931761/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/611981931761/05-1280.webp</picture>
+        <name>Бусы-галстук NTLI из лабрадора и кианита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-lab-62-01</vendorCode>
+        <description>Бусы-галстук из лабрадора и кианита в 5 нитей</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-gem-04" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-barochnogo-zhemchuga-s-kulonom/</url>
+        <price>25990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/477284278081/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/477284278081/02-1280.webp</picture>
+        <name>Бусы NTLI из барочного жемчуга с кулоном</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-gem-04</vendorCode>
+        <description>Бусы из барочного жемчуга с кулоном. Бусы из комплекта. Серьги, браслет можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-turm-7-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-turmalina-s-tsirkonom/</url>
+        <price>5990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/401643751521/01-1280.webp</picture>
+        <name>Серьги NTLI из турмалина с цирконом</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-turm-7-01</vendorCode>
+        <description>Серьги из турмалина Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-ames-5-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-ametista-s-tsirkonom/</url>
+        <price>5990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/262175259091/01-1280.webp</picture>
+        <name>Серьги NTLI из аметиста с цирконом</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-ames-5-02</vendorCode>
+        <description>Серьги из аметиста Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-gem-05" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-zhemchuga-dvuh-tsvetov/</url>
+        <price>15990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/564411238961/01-1280.webp</picture>
+        <name>Бусы NTLI из жемчуга двух цветов</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-gem-05</vendorCode>
+        <description>Бусы из жемчуга двух цветов . Бусы из комплекта. Серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="gl-kw-gh-60-01" available="true">
+        <url>https://ntli-jewelry.ru/product/tsepochka-choker-na-ochki-ntli-iz-kvartsa-i-gornogo-hrustalya/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/107693325381/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/107693325381/02-1280.webp</picture>
+        <name>Цепочка-чокер на очки NTLI из кварца и горного хрусталя</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>gl-kw-gh-60-01</vendorCode>
+        <description>Цепочка-чокер на очки из белого кварца и горного хрусталя</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-gem-07-05" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-chernogo-i-belogo-barochnogo-zhemchuga/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/542635431451/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/542635431451/02-1280.webp</picture>
+        <name>Серьги NTLI из черного и белого барочного жемчуга</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-gem-07-05</vendorCode>
+        <description>Серьги из черного барочного и белого жемчуга Не тяжелые. Гипоаллергенные. Подвижные.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-cit-kv-18-01" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-tsitrina-i-rozovogo-kvartsa-v-3-niti/</url>
+        <price>17990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/359335348171/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/359335348171/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/359335348171/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/359335348171/04-1280.webp</picture>
+        <name>Браслет NTLI из цитрина и розового кварца в 3 нити</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-cit-kv-18-01</vendorCode>
+        <description>Браслет из цитрина в 3 ряда нитей</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-gr-gr-00-01" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-granata/</url>
+        <price>13990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/539688754641/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/539688754641/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/539688754641/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/539688754641/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/539688754641/05-1280.webp</picture>
+        <name>Браслет NTLI из граната</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-gr-gr-00-01</vendorCode>
+        <description>Браслет из зеленого граната в 5 рядов</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-cit-00-02" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-tsitrina-na-tsepochke/</url>
+        <price>5990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/316869861271/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/316869861271/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/316869861271/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/316869861271/04-1280.webp</picture>
+        <name>Браслет NTLI из цитрина на цепочке</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-cit-00-02</vendorCode>
+        <description>Браслет из цитрина</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-cit-15-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-tsitrina/</url>
+        <price>5990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/972398138511/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/972398138511/02-1280.webp</picture>
+        <name>Серьги NTLI из цитрина</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-cit-15-01</vendorCode>
+        <description>Серьги из цитрина Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kia-20-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-kianita-ochen-dlinnye/</url>
+        <price>5990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/572891777751/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/572891777751/02-1280.webp</picture>
+        <name>Серьги NTLI из кианита очень длинные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kia-20-01</vendorCode>
+        <description>Серьги из кианита Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-labr-15-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-asimmetriya-ntli-iz-labradora/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/181698362891/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/181698362891/02-1280.webp</picture>
+        <name>Серьги - асимметрия NTLI из лабрадора</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-labr-15-01</vendorCode>
+        <description>Серьги из лабрадора ассиметричные Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-ams-12-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-ametista-dlinnye/</url>
+        <price>4990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/271409936941/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/271409936941/02-1280.webp</picture>
+        <name>Серьги NTLI из аметиста длинные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-ams-12-01</vendorCode>
+        <description>Серьги из аметиста Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-laz-00-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-lazurita/</url>
+        <price>25990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/749591813541/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/749591813541/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/749591813541/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/749591813541/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/749591813541/05-1280.webp</picture>
+        <name>Бусы NTLI из лазурита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-laz-00-01</vendorCode>
+        <description>Бусы-трансформеры из лазурита Можно носить как с кулоном, так и без.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-kia-60-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-kianita/</url>
+        <price>15990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/538550261061/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/538550261061/02-1280.webp</picture>
+        <name>Бусы NTLI из кианита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-kia-60-01</vendorCode>
+        <description>Бусы из кианита со съемным кулоном Бусы из комплекта. Серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-hriz-60-02" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-hrizopraza/</url>
+        <price>40990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/283825246541/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/283825246541/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/283825246541/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/283825246541/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/283825246541/05-1280.webp</picture>
+        <name>Бусы NTLI из хризопраза</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-hriz-60-02</vendorCode>
+        <description>Бусы из хризопраза со съемным кулоном</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-hriz-130-02" available="true">
+        <url>https://ntli-jewelry.ru/product/arkan-ntli-iz-hrizopraza/</url>
+        <price>65990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/384788523711/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/384788523711/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/384788523711/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/384788523711/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/384788523711/05-1280.webp</picture>
+        <name>Аркан NTLI из хризопраза</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-hriz-130-02</vendorCode>
+        <description>Бусы-аркан трансформеры из хризопраза со съемным кулоном. Можно носить как в варианте аркана, так и в варианте бус в 2 нити или кросс-боди. Бусы из комплекта. Серьги, браслет можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-gem-kw-280-01" available="true">
+        <url>https://ntli-jewelry.ru/product/arkan-ntli-iz-morganita-i-zhemchuga/</url>
+        <price>85990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/640760347631/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/640760347631/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/640760347631/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/640760347631/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/640760347631/05-1280.webp</picture>
+        <name>Аркан NTLI из морганита и жемчуга</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-gem-kw-280-01</vendorCode>
+        <description>Бусы-аркан трансформеры из жемчуга, морганита и горного хрусталя со съемными кулонами. Можно носить как в варианте аркана, так и в варианте многорядных бус или кросс-боди. Бусы из комплекта. Браслет, серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-gem-kw-19-01" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-morganita-i-zhemchuga/</url>
+        <price>20990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/509062938611/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/509062938611/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/509062938611/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/509062938611/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/509062938611/05-1280.webp</picture>
+        <name>Браслет NTLI из морганита и жемчуга</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-gem-kw-19-01</vendorCode>
+        <description>Браслет в 5 нитей из жемчуга, морганита, горного хрусталя Браслет из комплекта. Бусы-аркан можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-mor-80-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-morganita/</url>
+        <price>45990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/227957670851/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/227957670851/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/227957670851/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/227957670851/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/227957670851/05-1280.webp</picture>
+        <name>Бусы NTLI из морганита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-mor-80-01</vendorCode>
+        <description>Бусы-трансформеры из морганита и горного хрусталя со съемным кулоном Бусы входят в комплект. Браслет и серьги продаются отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-hriz-10-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-hrizopraza/</url>
+        <price>8990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/963711510061/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/963711510061/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/963711510061/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/963711510061/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/963711510061/05-1280.webp</picture>
+        <name>Серьги NTLI из хризопраза</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-hriz-10-01</vendorCode>
+        <description>Серьги из хризопраза (ассиметрия) Серьги из комплекта. Бусы можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-gh-15-00" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-gornogo-hrustalya/</url>
+        <price>6990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/115169755571/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/115169755571/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/115169755571/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/115169755571/04-1280.webp</picture>
+        <name>Серьги NTLI из горного хрусталя</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-gh-15-00</vendorCode>
+        <description>Серьги с горным хрусталем (ассиметрия)</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-flu-4-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-flyuorita-asimmetrichnye/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/420581165381/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/420581165381/02-1280.webp</picture>
+        <name>Серьги NTLI из флюорита асимметричные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-flu-4-02</vendorCode>
+        <description>Серьги из флюорита (ассиметрия) Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-gr-gr-17-02" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-zelenogo-granata/</url>
+        <price>17990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/990478878292/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/990478878292/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/990478878292/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/990478878292/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/990478878292/05-1280.webp</picture>
+        <name>Браслет NTLI из зеленого граната</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-gr-gr-17-02</vendorCode>
+        <description>Браслет из зеленого граната в 11 нитей Браслет из комплекта. Серьги, бусы можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-amaz-33-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-choker-ntli-iz-amazonita/</url>
+        <price>6990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/919056985722/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/919056985722/02-1280.webp</picture>
+        <name>Бусы-чокер NTLI из амазонита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-amaz-33-01</vendorCode>
+        <description>Бусы-чокер из амазонита. Бусы из комплекта. Браслет, серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-amaz-4-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-amazonita/</url>
+        <price>4990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/553238334282/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/553238334282/02-1280.webp</picture>
+        <name>Серьги NTLI из амазонита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-amaz-4-01</vendorCode>
+        <description>Серьги из амазонита. Серьги из комплекта. Бусы, браслет можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-rau-pras-09-02" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-praziolita-i-rauhtopaza/</url>
+        <price>10990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/170033037382/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/170033037382/02-1280.webp</picture>
+        <name>Серьги NTLI из празиолита и раухтопаза</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-rau-pras-09-02</vendorCode>
+        <description>Серьги-грозди из празиолита и раухтопаза Серьги из комплекта. Браслет, бусы можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-kv-cit-6-10-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-rozovogo-kvartsa/</url>
+        <price>8990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/399788673232/01-1280.webp</picture>
+        <name>Серьги NTLI из розового кварца</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-kv-cit-6-10-01</vendorCode>
+        <description>Серьги ассиметрия из цитрина, мадагаскарского кварца, хризолита. Серьги из комплекта. Бусы-аркан-кроссбоди, браслет в 3 нити, браслет в 5 нитей можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-kv-cit-130-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-arkan-ntli-iz-tsitrina-hrizolita/</url>
+        <price>25990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/928985443752/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/928985443752/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/928985443752/03-1280.webp</picture>
+        <name>Бусы-аркан NTLI из цитрина, хризолита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-kv-cit-130-01</vendorCode>
+        <description>Бусы-аркан трансформеры из цитрина, мадагаскарского кварца, хризолита со съемными кулонами. Можно носить как в варианте аркана, так и в варианте бус в несколько нитей или кросс-боди. Бусы из комплекта. Браслет в 3 нити, браслет в 5 нитей, серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-pras-45-01" available="true">
+        <url>https://ntli-jewelry.ru/product/kole-ntli-iz-praziolita/</url>
+        <price>36990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/420992980972/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/420992980972/02-1280.webp</picture>
+        <name>Колье NTLI из празиолита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-pras-45-01</vendorCode>
+        <description>Колье из празиолита и горного хрусталя со съемными кулоном. Бусы из комплекта. Браслет, серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-gem-130-05" available="true">
+        <url>https://ntli-jewelry.ru/product/arkan-ntli-iz-zhemchuga-so-semnymi-kulonami/</url>
+        <price>47990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/357705547312/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/357705547312/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/357705547312/03-1280.webp</picture>
+        <name>Аркан NTLI из жемчуга со съемными кулонами</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-gem-130-05</vendorCode>
+        <description>Бусы-аркан трансформеры из жемчуга и жемчуга барокко со съемными кулонами. Можно носить как в варианте аркана, так и в варианте бус в несколько нитей или кросс-боди. Бусы из комплекта. Браслет, серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-gem-36+5-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-choker-ntli-iz-zhemchuga/</url>
+        <price>10990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/252563686132/01-1280.webp</picture>
+        <name>Бусы-чокер NTLI из жемчуга</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-gem-36+5-01</vendorCode>
+        <description>Бусы-чокер из жемчуга Бусы из комплекта. Браслет, серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-rau-10-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-rauhtopaza-krupnye/</url>
+        <price>11990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/542429700202/01-1280.webp</picture>
+        <name>Серьги NTLI из раухтопаза крупные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-rau-10-01</vendorCode>
+        <description>Серьги из раухтопаза Серьги из комплекта. Браслет, бусы можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-ag-55-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-agata/</url>
+        <price>7990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/810694662662/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/810694662662/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/810694662662/03-1280.webp</picture>
+        <name>Бусы NTLI из агата</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-ag-55-01</vendorCode>
+        <description>Бусы из агата. Съемный кулон в комплекте. Бусы из комплекта. Браслет, серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-rt-pras-18-01" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-praziolita-i-rauhtopaza-v-5-nitey/</url>
+        <price>22400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/130351168732/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/130351168732/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/130351168732/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/130351168732/04-1280.webp</picture>
+        <name>Браслет NTLI из празиолита и раухтопаза в 5 нитей</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-rt-pras-18-01</vendorCode>
+        <description>Браслет из празиолита и раухтопаза в 5 нитей Браслет из комплекта. Серьги-грозди, серьги, бусы можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-gem-17-04" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-zhemchuga-s-podveskoy-kistyu/</url>
+        <price>38990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/175196250972/01-1280.webp</picture>
+        <name>Браслет NTLI из жемчуга с подвеской-кистью</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-gem-17-04</vendorCode>
+        <description>Браслет из жемчуга с одной подвеской-кистью на выбор (длинной или короткой). Браслет из комплекта. Бусы - аркан - кросс-боде с подвесками-барочного жемчуга, бусы - аркан - кросс-боде с подвесками-кисти из жемчуга, серьги и одну из кисточек можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-gem-130-04" available="true">
+        <url>https://ntli-jewelry.ru/product/arkan-ntli-iz-zhemchuga-so-semnymi-kistyami/</url>
+        <price>42990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/950656957102/01-1280.webp</picture>
+        <name>Аркан NTLI из жемчуга со съемными кистями</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-gem-130-04</vendorCode>
+        <description>Бусы-аркан трансформеры из жемчуга со съемными кисточками. Можно носить как в варианте аркана, так и в варианте бус в несколько нитей или кросс-боди. Бусы из комплекта. Браслет, серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-pras-135-01" available="true">
+        <url>https://ntli-jewelry.ru/product/arkan-ntli-iz-praziolita/</url>
+        <price>40990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/994537263622/01-1280.webp</picture>
+        <name>Аркан NTLI из празиолита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-pras-135-01</vendorCode>
+        <description>Бусы-аркан трансформеры из празиолита, горного хрусталя со съемными кулонами. Можно носить как в варианте аркана, так и в варианте бус в несколько нитей или кросс-боди. Бусы из комплекта. Браслет, серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-akv-00-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-rozovogo-madagaskarskogo-kvartsa-dlinnye/</url>
+        <price>6490</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/582257108562/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/582257108562/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/582257108562/03-1280.webp</picture>
+        <name>Серьги NTLI из розового мадагаскарского кварца длинные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-akv-00-01</vendorCode>
+        <description>Серьги из розового мадагаскарского кварца. Серьги из комплекта. Браслет, бусы можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-ams-00-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-ametista/</url>
+        <price>12990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/611596529802/01-1280.webp</picture>
+        <name>Бусы NTLI из аметиста</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-ams-00-01</vendorCode>
+        <description>Бусы из аметиста со съемным кулоном</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-cit-50-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-tsitrina/</url>
+        <price>10990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/963133079462/01-1280.webp</picture>
+        <name>Бусы NTLI из цитрина</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-cit-50-01</vendorCode>
+        <description>Бусы из цитрина со съемным кулоном Бусы из комплекта. Серьги и браслет можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-turm-15-01" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-chernogo-turmalina/</url>
+        <price>6990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/189797449912/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/189797449912/02-1280.webp</picture>
+        <name>Серьги NTLI из черного турмалина</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-turm-15-01</vendorCode>
+        <description>Серьги из черного турмалина. Серьги из комплекта. Бусы-аркан можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-ang-09-03" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-angelita-dlinnye-izognutye/</url>
+        <price>5500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/985750093732/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/985750093732/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/985750093732/03-1280.webp</picture>
+        <name>Серьги NTLI из ангелита длинные изогнутые</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-ang-09-03</vendorCode>
+        <description>Серьги из ангелита мятного цвета длинные Серьги из комплекта. Браслет и бусы можно приобрести отдельно. Не тяжелые. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-flu-4-03" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-flyuorita-svetlo-myatnye/</url>
+        <price>5500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/383102754742/01-1280.webp</picture>
+        <name>Серьги NTLI из флюорита светло-мятные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-flu-4-03</vendorCode>
+        <description>Серьги из флюорита Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-flu-4-04" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-flyuorita-myatnye-s-kruglymi-kamnyami/</url>
+        <price>5500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/624498153202/01-1280.webp</picture>
+        <name>Серьги NTLI из флюорита мятные с круглыми камнями</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-flu-4-04</vendorCode>
+        <description>Серьги из флюорита Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="ea-flu-4-05" available="true">
+        <url>https://ntli-jewelry.ru/product/sergi-ntli-iz-flyuorita-zelenye-asimmetrichnye/</url>
+        <price>5500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/189568744952/01-1280.webp</picture>
+        <name>Серьги NTLI из флюорита зеленые асимметричные</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>ea-flu-4-05</vendorCode>
+        <description>Серьги из флюорита ассимитричные Не тяжелые. Гипоаллергенные. Подвижные. Английская застежка.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-sap-19-01" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-choker-ntli-iz-sapfirina/</url>
+        <price>20000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/873709472512/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/873709472512/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/873709472512/03-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/873709472512/04-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/873709472512/05-1280.webp</picture>
+        <name>Браслет-чокер NTLI из сапфирина</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-sap-19-01</vendorCode>
+        <description>Браслет- чокер NTLI из сапфирина (голубой агат), горного хрусталя. Трансформируется в чокер. Идет в комплекте с двумя сменными цепочками. Браслет из комплекта. Бусы-аркан-кросс-боди из более мелких бусин, бусы-аркан-кросс-боди из крупных бусин, серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-sap-130-01" available="true">
+        <url>https://ntli-jewelry.ru/product/arkan-ntli-iz-sapfirina/</url>
+        <price>65000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/645441053252/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/645441053252/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/645441053252/03-1280.webp</picture>
+        <name>Аркан NTLI из сапфирина</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-sap-130-01</vendorCode>
+        <description>Бусы-аркан из салфирина (голубой агат) Можно носить как в варианте аркана, так и в варианте многорядных бус или кросс-боди. Арканы из комплекта. Бусы-аркан-кроссбоди1, браслет-чокер и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-gh-55-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-ntli-iz-hrustalya/</url>
+        <price>15000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/771067395112/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/771067395112/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/771067395112/03-1280.webp</picture>
+        <name>Бусы NTLI из хрусталя</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-gh-55-01</vendorCode>
+        <description>Бусы из горного хрусталя . В комплекте идет съемный кулон. Бусы из комплекта. Арканы и серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-pras-18-01" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-praziolita/</url>
+        <price>12500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/991631471022/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/991631471022/02-1280.webp</picture>
+        <name>Браслет NTLI из празиолита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-pras-18-01</vendorCode>
+        <description>Браслет из празиолита и горного хрусталя. Браслет из комплекта. Колье, серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-kv-cit-18-19-03" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-tsitrina-kvartsa-i-hrizolita-v-5-nitey/</url>
+        <price>16000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/519141935142/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/519141935142/02-1280.webp</picture>
+        <name>Браслет NTLI из цитрина, кварца и хризолита в 5 нитей</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-kv-cit-18-19-03</vendorCode>
+        <description>Браслет в 5 рядов нитей из цитрина, мадагаскарского кварца, хризолита. Браслет из комплекта. Бусы-аркан-кроссбоди, браслет в 3 нити, серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-kv-cit-18-19-02" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-tsitrina-kvartsa-i-hrizolita-v-3-niti/</url>
+        <price>12000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/292798562332/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/292798562332/02-1280.webp</picture>
+        <name>Браслет NTLI из цитрина, кварца и хризолита в 3 нити</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-kv-cit-18-19-02</vendorCode>
+        <description>Браслет в 3 ряда нитей из цитрина, мадагаскарского кварца, хризолита. Браслет из комплекта. Бусы-аркан-кроссбоди, браслет в 5 нитей, серьги можно приобрести отдельно.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="bro-matr-amoz-01" available="true">
+        <url>https://ntli-jewelry.ru/product/brosh-matreshka-ntli-iz-amozonita-tsirkona-i-gematita/</url>
+        <price>7000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/995736967263/01-1280.webp</picture>
+        <name>Брошь-матрешка NTLI из амозонита, циркона и гематита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>bro-matr-amoz-01</vendorCode>
+        <description>Брошь-матрешка NTLI из амозонита, циркона и гематита ручной работы. Натуральные камни, гипоаллергенная фурнитура. Бесплатная доставка СДЭК по России, оплата при получении.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="bro-matr-akv-01" available="true">
+        <url>https://ntli-jewelry.ru/product/brosh-matreshka-ntli-iz-akvamarina-gornogo-hrustalya-i-gematita/</url>
+        <price>7500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/705581107733/01-1280.webp</picture>
+        <name>Брошь-матрешка NTLI из аквамарина, горного хрусталя и гематита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>bro-matr-akv-01</vendorCode>
+        <description>Брошь-матрешка NTLI из аквамарина, горного хрусталя и гематита ручной работы. Натуральные камни, гипоаллергенная фурнитура. Бесплатная доставка СДЭК по России, оплата при получении.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-sotu-kia-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-sotuar-ntli-iz-kianita-tsirkona-i-gematita/</url>
+        <price>37000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/694160841723/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/694160841723/02-1280.webp</picture>
+        <name>Бусы-сотуар NTLI из кианита, циркона и гематита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-sotu-kia-01</vendorCode>
+        <description>Бусы-сотуар NTLI из кианита, циркона и гематита ручной работы. Натуральные камни, гипоаллергенная фурнитура. Бесплатная доставка СДЭК по России, оплата при получении.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-cross-kia-01" available="true">
+        <url>https://ntli-jewelry.ru/product/tsep-kross-bodi-ntli-iz-kianita-tsirkona-i-gematita/</url>
+        <price>15000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/447418328273/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/447418328273/02-1280.webp</picture>
+        <name>Цепь-кросс-боди NTLI из кианита, циркона и гематита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-cross-kia-01</vendorCode>
+        <description>Цепь-кросс-боди NTLI из кианита, циркона и гематита ручной работы. Натуральные камни, гипоаллергенная фурнитура. Бесплатная доставка СДЭК по России, оплата при получении.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="br-kia-01" available="true">
+        <url>https://ntli-jewelry.ru/product/braslet-ntli-iz-kianita-tsirkona-i-gematita/</url>
+        <price>16000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/215734817093/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/215734817093/02-1280.webp</picture>
+        <name>Браслет NTLI из кианита, циркона и гематита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>br-kia-01</vendorCode>
+        <description>Браслет NTLI из кианита, циркона и гематита ручной работы. Натуральные камни, гипоаллергенная фурнитура. Бесплатная доставка СДЭК по России, оплата при получении.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="bro-kok-gem-01" available="true">
+        <url>https://ntli-jewelry.ru/product/brosh-kokoshnik-ntli-iz-naturalnogo-zhemchuga-i-gematita/</url>
+        <price>7000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/922434841673/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/922434841673/02-1280.webp</picture>
+        <name>Брошь-кокошник NTLI из натурального жемчуга и гематита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>bro-kok-gem-01</vendorCode>
+        <description>Брошь-кокошник NTLI из натурального жемчуга и гематита ручной работы. Натуральные камни, гипоаллергенная фурнитура. Бесплатная доставка СДЭК по России, оплата при получении.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="bro-bul-podves-01" available="true">
+        <url>https://ntli-jewelry.ru/product/brosh-bulavka-ntli-s-podveskami/</url>
+        <price>15000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/671292739123/01-1280.webp</picture>
+        <name>Брошь-булавка NTLI с подвесками</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>bro-bul-podves-01</vendorCode>
+        <description>Брошь-булавка NTLI с подвесками ручной работы. Натуральные камни, гипоаллергенная фурнитура. Бесплатная доставка СДЭК по России, оплата при получении.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="bro-bul-tsepoch-01" available="true">
+        <url>https://ntli-jewelry.ru/product/brosh-bulavka-ntli-s-tsepochkami/</url>
+        <price>15000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/504876878303/01-1280.webp</picture>
+        <name>Брошь-булавка NTLI с цепочками</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>bro-bul-tsepoch-01</vendorCode>
+        <description>Брошь-булавка NTLI с цепочками ручной работы. Натуральные камни, гипоаллергенная фурнитура. Бесплатная доставка СДЭК по России, оплата при получении.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="bro-kok-cit-01" available="true">
+        <url>https://ntli-jewelry.ru/product/brosh-kokoshnik-ntli-iz-tsitrina/</url>
+        <price>10000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/259544022703/01-1280.webp</picture>
+        <name>Брошь-кокошник NTLI из цитрина</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>bro-kok-cit-01</vendorCode>
+        <description>Брошь-кокошник NTLI из цитрина ручной работы. Натуральные камни, гипоаллергенная фурнитура. Бесплатная доставка СДЭК по России, оплата при получении.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+      <offer id="nc-opal-hriz-01" available="true">
+        <url>https://ntli-jewelry.ru/product/busy-tsep-ntli-iz-opala-i-hrizolita/</url>
+        <price>90000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://ntli-jewelry.ru/images/products/511316630343/01-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/511316630343/02-1280.webp</picture><picture>https://ntli-jewelry.ru/images/products/511316630343/03-1280.webp</picture>
+        <name>Бусы-цепь NTLI из опала и хризолита</name>
+        <vendor>NTLI</vendor>
+        <vendorCode>nc-opal-hriz-01</vendorCode>
+        <description>Бусы-цепь NTLI из опала и хризолита ручной работы. Натуральные камни, гипоаллергенная фурнитура. Бесплатная доставка СДЭК по России, оплата при получении.</description>
+        <sales_notes>Бесплатная доставка СДЭК, оплата при получении наличными или картой</sales_notes>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
